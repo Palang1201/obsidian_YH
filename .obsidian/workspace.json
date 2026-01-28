@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "f5a3a6cde138d72f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e426fa51aebf85c7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "315f315307824811",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Phase1_기본환경설정_도구설치.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Phase1_기본환경설정_도구설치"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bfdbd15a31602c79",
+    "type": "split",
+    "children": [
+      {
+        "id": "ff26e0ee2b847a0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "101b2711d5f1b53c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "bb33bd2021399244",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "69e89e0324c82a11",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d43d139545a3c6cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "422813463c209d20",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4678d9fdf959c32b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "b1f4691b4bde21ae",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "c58b4943e333d86b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "27ac58412debea6f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0f7cf2a710d707bd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "315f315307824811",
+  "lastOpenFiles": [
+    "Homework/No1/git_version.png",
+    "Homework/No1/스크린샷 2026-01-25 175226.png",
+    "Homework/No1/Claude_version.png",
+    "Homework/No1/스크린샷 2026-01-25 175117.png",
+    "Homework/No1",
+    "Homework/새 폴더",
+    "Homework",
+    "새 폴더",
+    "000_PARA/Resource/008_eduDoc/버전관리/Git 기본 명령어.md",
+    "000_PARA/Resource/008_eduDoc/버전관리",
+    "000_PARA/Resource/008_eduDoc",
+    "000_PARA/Resource",
+    "000_PARA",
+    "Phase1_기본환경설정_도구설치.md",
+    "Welcome.md"
+  ]
+}
