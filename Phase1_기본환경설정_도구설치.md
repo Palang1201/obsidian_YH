@@ -549,12 +549,12 @@ https://github.com/사용자명/obsidian-퇴직준비세미나
 과제 제출 전 다음 항목들을 확인하세요:
 
 - [x] Obsidian 실행 가능, Vault 생성됨
-- [ ] Claude Code 설치 완료 (`claude --version` 정상 작동)
-- [ ] `git --version` 명령어 정상 작동
-- [ ] GitHub 계정 생성됨
-- [ ] Obsidian Vault가 GitHub **Public** 저장소에 업로드됨
-- [ ] `node -v` 명령어 정상 작동
-- [ ] `python --version` 명령어 정상 작동
+- [x] Claude Code 설치 완료 (`claude --version` 정상 작동)
+- [x] `git --version` 명령어 정상 작동
+- [x] GitHub 계정 생성됨
+- [x] Obsidian Vault가 GitHub **Public** 저장소에 업로드됨
+- [x] `node -v` 명령어 정상 작동
+- [x] `python --version` 명령어 정상 작동
 - [ ] 스크린샷 2장 촬영 완료 (Claude Code 설치 화면, GitHub 저장소 화면)
 - [ ] 이메일에 GitHub 저장소 URL 포함
 - [ ] 이메일 제출 완료
